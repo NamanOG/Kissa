@@ -45,7 +45,23 @@ Kissa Reserve is an optional one-time add-on sold through the Microsoft Store. M
 
 - **Your photo:** if you choose a photo as a room, Kissa keeps a resized copy in its data folder on your PC. It is never uploaded, and you can remove it in Reserve.
 - **Your name:** a name you enter for your records stays on your PC.
-- **The trial:** whether you have used the 30-minute trial, and when it ends, is stored on your PC.
+- **The trial:** whether you have used the trial, and when it ends, is stored on your PC.
+
+### Reserve paid by UPI (India)
+
+In India you can also pay for Reserve by UPI on the website's Reserve page, directly to the developer. Microsoft is not part of that payment.
+
+- **What the order form collects:** the email address your key goes to, your name, your city (and state, if you give it), the payment's 12-digit UTR, and a screenshot of the payment from your UPI app as proof of payment. They are kept in private storage that only the website and the developer can read, and are used only to check your payment and send your key.
+- **How long it is kept:** when your key is sent, the order is closed and the developer keeps a record of the sale in the same private storage: your email, name, city, UTR, amount, date and the payment screenshot, for refunds, support and his accounts. If a payment is marked as not received, its screenshot is deleted at once. An order nobody handles deletes itself after 60 days. The UTR is kept so it cannot be used twice.
+- **Your key** contains the email address it was made for. Kissa checks it on your PC, offline, and sends it nowhere.
+- **Emails:** the order confirmation and your key are emailed to you through Resend, an email delivery service, under its own privacy policy.
+- Your payment itself is handled by your UPI app and bank under their own privacy policies.
+
+## Scrobbling and Kissa On Air (off unless you turn them on)
+
+- **Last.fm and ListenBrainz:** if you connect your own account, Kissa sends each track you play (title, artist, album and the time you played it) to that service so it appears in your listening history there. Last.fm signs you in on its own website; ListenBrainz uses a user token you paste in. Disconnecting stops it. Each service handles your data under its own privacy policy.
+- **Kissa On Air:** a page for OBS that shows your record. It runs only on your own PC (`http://127.0.0.1`, ports 47340-47342), answers only requests from this PC, and is off until you switch it on.
+- **Phone remote:** works only on your own Wi-Fi, after you scan a QR code and enter a six-digit code. Nothing goes through the internet.
 
 ## Links you open yourself
 
@@ -55,7 +71,7 @@ Focus session cards are rendered on your PC and saved or copied only when you ch
 
 ## The website
 
-The Kissa website sets no cookies. It counts page visits with Vercel Web Analytics, which is cookieless and records pages viewed, referrer, browser, operating system, device type and country, without identifying individual visitors. It loads its typefaces from Google Fonts (the app itself carries its own fonts and contacts no font server).
+The Kissa website sets no cookies for visitors. Its private admin page, used only by the developer, sets one sign-in cookie. It counts page visits with Vercel Web Analytics, which is cookieless and records pages viewed, referrer, browser, operating system, device type and country, without identifying individual visitors. It loads its typefaces from Google Fonts (the app itself carries its own fonts and contacts no font server).
 
 ## Changes and contact
 
