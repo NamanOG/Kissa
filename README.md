@@ -22,41 +22,43 @@ If the room becomes part of your listening ritual, leave a [rating or review in 
 
 ## The room takes its color from the record
 
-One evening it's *Passionfruit*. The sleeve becomes the center of the scene; Match Album brings its palette into the room while Moving light follows the music. Choose Gentle, Balanced or Lively when you want more or less movement.
+One evening it's *Ghost Town*. The sleeve sits beside the deck, the label turns on the platter, and Kissa takes the colour of the album into the room while Moving light follows the music. It works with whatever is playing in Spotify, Apple Music, TIDAL or YouTube Music.
 
-![The Deck showing Drake's Passionfruit from More Life, with the record turning in a violet listening room](./assets/readme/drake-passionfruit.webp)
+![The Deck in Kissa 5.3 playing Ghost Town by Kanye West, the room washed in the blue of the ye cover](./assets/readme/deck-ghost-town.webp)
 
-*“Passionfruit” by Drake, from **More Life**. The room follows a different record, and the palette changes with it.*
+*"Ghost Town" by Kanye West, from **ye**. Every record lights the room.*
 
 ## Some nights are made of words
 
 The song stays in view as the lyric line comes forward. Kissa follows the playback clock, with word progression when the recording has word-level timing. Search for a better match, adjust the timing, or bring your own `.lrc` file when the words need help finding their place.
 
-![Kissa's lyrics view for Drake's Nokia, with the current lyric line highlighted beside the artwork](./assets/readme/drake-nokia.webp)
+![Kissa's lyrics view for Superhero, the current line bright over a plum wash taken from the cover](./assets/readme/lyrics-superhero.webp)
 
-*“Nokia” by Drake, from **$ome $exy $ongs 4 U**. Lyrics are looked up through LRCLIB; availability and timing depend on the recording and its source data.*
+*"Superhero" by Metro Boomin, Future and Chris Brown. Lyrics are looked up through LRCLIB; availability and timing depend on the recording and its source data.*
 
 ## Then let the day get quieter
 
-The Focus Room leaves space for a timed sitting, a few small steps, and the song that brought you there. Choose a scene, set the length, and work while the record remains in view.
+The Focus Room leaves space for a timed sitting, a few small steps, and the song that brought you there. Choose rain, snow, forest, night or fire, set the length, and work while the record stays in view.
 
-![The Focus Room with a rain-washed Japanese garden, a record, and Bad Bunny's DtMF playing during a focus sitting](./assets/readme/bad-bunny-dtmf.webp)
+![The Focus Room in a rain-washed garden with Pyramids by Frank Ocean on the record](./assets/readme/focus-room.webp)
 
-*“DtMF” by Bad Bunny. A little green in the room, a little time for yourself.*
+*"Pyramids" by Frank Ocean. A little green in the room, a little time for yourself.*
 
-## Every record brings another room
+## Every album you heard whole, kept
 
-The same deck can feel entirely different from one album to the next. Here, “Superhero” spills violet light across the turntable; album art, tonearm and playback stay together in the scene.
+The Shelf keeps every record you played, with covers, plays and the lines you saved, as sleeves, a grid or a crate. For a quieter screen, open the mini player or the full-screen Listening Display; pair the phone remote on the same Wi-Fi when you want playback controls in hand.
 
-![Kissa's Deck showing Superhero from Heroes & Villains by Metro Boomin, Future and Chris Brown](./assets/readme/metro-boomin-superhero.webp)
-
-*“Superhero” by Metro Boomin, Future and Chris Brown, from **Heroes & Villains**.*
-
-The Record Shelf keeps the albums you've heard close by, ready to browse as sleeves, a grid, or a crate. **Pressed** turns a week, month or year of listening into a personal story. For a quieter screen, open the mini player or the full-screen Listening Display; pair the phone remote on the same Wi-Fi when you want playback controls in hand.
+![The Shelf showing a grid of albums played in Kissa, from OK Computer to After Hours](./assets/readme/shelf.webp)
 
 ## In 5.3, the room stays up late
 
-**Night mode** dims the room to the cover, a small clock and the words that are playing. A **Studio deck** joins the house turntable, and the deck can tilt toward you for a closer look. Your plays can go to **Last.fm** or **ListenBrainz**, **YouTube Music** now plays a full part in a Chromium browser, and **Kissa On Air** puts what you're playing on a stream through a local page for OBS. **Today in Kissa** leaves a small note each day about something worth trying.
+**Night mode** dims the room to the whole cover as weather, a small clock and the words that are playing. A **Studio deck** joins the house turntable, and the deck can tilt toward you for a closer look. Your plays can go to **Last.fm** or **ListenBrainz**, **YouTube Music** now plays a full part in a Chromium browser, and **Kissa On Air** puts what you're playing on a stream through a local page for OBS. **Today in Kissa** leaves a small note each day about something worth trying.
+
+![Night mode: the ye cover as a mountain sky, a small clock and the sung line, with the song's constellation drawn over the peaks](./assets/readme/night-mode.webp)
+
+**Pressed** turns a month of listening into a woodblock print you can save or share: hours at the platter, the record of the month and when you listen.
+
+![Pressed: Your November, pressed, beside a woodblock print of a moon over pink mountains](./assets/readme/pressed-print.webp)
 
 Your own records still move in: add the folders where your music lives, and Kissa plays MP3, FLAC, AAC, Ogg, Opus and WAV with gapless albums, crossfades and ReplayGain. The Deck, Shelf, Lyrics, Focus and Sessions are places in one room; press **Ctrl+K** to find any record, room, day or action.
 
@@ -64,7 +66,23 @@ Your own records still move in: add the folders where your music lives, and Kiss
 
 ## Kissa Reserve
 
-An optional add-on for the room you already use, bought once inside Kissa. Sixteen painted rooms stand behind the deck, from a Lisbon morning to a field of cherry blossom, each with its own light, motion and sound, and Match the album picks the room that suits the record. Records can be pressed in colour or as picture discs with your name in the run-out, the deck comes in more finishes, Night mode lets the lyrics gather into a constellation for the song, and **Pressed** turns each month of listening into a woodblock print. Try all of it free for two hours, counted only while a room is on screen, at a founding price until 25 December. Everything else in Kissa stays free.
+An optional add-on for the room you already use, bought once inside Kissa. Sixteen painted rooms stand behind the deck, from a Lisbon morning to a field of cherry blossom, each with its own light, motion and sound.
+
+![Kissa Reserve: an Italian hill town at golden hour behind the deck, with channel ORANGE on the platter](./assets/readme/reserve-painted-room.webp)
+
+**Match the album** picks the room that suits each cover, and changes with the song.
+
+![Match the album: a violet fire room chosen for Superhero by Metro Boomin](./assets/readme/reserve-match-album.webp)
+
+Each room has a small motion of its own. In Sakura fields, deer, petals and wind move while you listen, with Fuji far away.
+
+![The Sakura fields room: cherry blossom, Mount Fuji and a teapot on the ledge, with OK Computer playing](./assets/readme/reserve-sakura-fields.webp)
+
+Records can be pressed in colour or as picture discs with your name in the run-out, the deck comes in more finishes, Night mode lets the lyrics gather into a constellation for the song, and Pressed prints come on Reserve papers with your own seal.
+
+![All sixteen Reserve rooms side by side, each with the deck in place](./assets/readme/reserve-sixteen-rooms.webp)
+
+Try all of it free for two hours, counted only while a room is on screen, at a founding price until 25 December. Everything else in Kissa stays free.
 
 ---
 
