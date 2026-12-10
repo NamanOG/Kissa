@@ -2,6 +2,17 @@
 
 Nothing here has been done. Every account action needs the owner.
 
+## 5.3 plan (decided 2026-12-05): Edge from its store, Chrome by hand
+
+1. Build: `pwsh -File extensions/kissa-youtube-music/store/package.ps1` makes `dist/kissa-youtube-music-<version>.zip` (1.1.3 now). When you bump the add-on, also bump `LATEST_ADDON_VERSION` in `apps/desktop/src/renderer/src/features/settings/youtubeMusicConnector.ts`, so hand-installed copies are told to update.
+2. **Edge Add-ons** (free): submit that zip with `LISTING.md` (step 4 below). When the listing is live, put its URL in
+   `CONNECTOR_STORE_LINKS.edge` in `apps/desktop/src/renderer/src/features/settings/youtubeMusicConnector.ts`.
+3. **Chrome** (no Web Store fee for now): push `extensions/kissa-youtube-music/` (with `INSTALL-CHROME.md`) to the
+   public GitHub repo, and attach the same zip to a GitHub release, so "latest" holds it. Kissa's Settings opens
+   `INSTALL-CHROME.md` on GitHub (`CHROME_INSTALL_GUIDE`), which links to the latest release.
+4. The YouTube Music setup in Kissa shows as soon as the Chrome guide link is set, so the guide and the release asset
+   must be live before 5.3 ships.
+
 ## What must happen before Kissa 4.4.0 can rely on it
 
 1. **Push** `PRIVACY.md` with the add-on section, so the privacy-policy link works.

@@ -1,6 +1,8 @@
-# Kissa connector for YouTube Music (prototype)
+# Kissa for YouTube Music
 
-Lets the Kissa desktop app show what plays on `music.youtube.com` in Discord. Windows cannot
+Puts what plays on `music.youtube.com` on Kissa's turntable (song, album, cover, time),
+lets Kissa's controls steer the tab, and, if chosen, shares it on Discord and Last.fm.
+Chrome users: see [INSTALL-CHROME.md](INSTALL-CHROME.md). Windows cannot
 tell YouTube Music apart from any other browser tab (every tab reports the same app id, and
 ordinary YouTube and ads report as "Music"), so Kissa takes YouTube Music only from this
 connector.
@@ -17,9 +19,8 @@ connector.
 
 ## Try it (development only)
 
-1. In Kissa: Settings → Discord → turn on sharing, then "Also share YouTube Music", then
-   "Pair connector".
-2. In Chrome or Edge: Extensions → Developer mode → Load unpacked → this folder.
+1. In Kissa: Settings, General, YouTube Music, Set up, then "Show pairing code".
+2. In Chrome or Edge: Extensions, Developer mode, Load unpacked, this folder.
 3. Open the connector's popup, type the code, and play something on music.youtube.com.
 
 ## Status and limits
