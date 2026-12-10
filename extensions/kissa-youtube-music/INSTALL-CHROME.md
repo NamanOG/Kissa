@@ -13,10 +13,9 @@ about two minutes, and you only do it once.
 
 ## 1. Download the add-on
 
-1. Download [kissa-youtube-music-1.1.3.zip](https://github.com/NamanOG/Kissa/raw/main/extensions/kissa-youtube-music/download/kissa-youtube-music-1.1.3.zip).
-2. Wait for the download to finish (it is a small file, under 50 KB).
-3. Find the file in your Downloads, right-click it and choose **Extract All**, then
-   **Extract**. You now have a folder called `kissa-youtube-music-1.1.3`.
+1. Download [kissa-youtube-music-1.1.3.zip](https://github.com/NamanOG/Kissa/raw/main/extensions/kissa-youtube-music/download/kissa-youtube-music-1.1.3.zip). It is a small file, under 50 KB.
+2. Open your Downloads folder, right-click the zip and choose **Extract All**.
+3. In the window that opens, click **Extract**. A new folder called `kissa-youtube-music-1.1.3` appears.
 4. Move that folder somewhere it can stay, for example `Documents\Kissa add-on`.
    **Do not delete it later:** Chrome runs the add-on from this folder.
 
@@ -59,8 +58,9 @@ keyboard keys or your phone remote, and the YouTube Music tab follows.
 An add-on added by hand does not update itself (one from Edge Add-ons does). Kissa tells you
 when a newer one is ready: Settings, General, YouTube Music shows "Add-on 1.x.x is ready".
 
-1. Download the new zip from the [download folder](https://github.com/NamanOG/Kissa/tree/main/extensions/kissa-youtube-music/download) and extract it **over the same folder**,
-   replacing the files.
+1. Download the new zip from the [download folder](https://github.com/NamanOG/Kissa/tree/main/extensions/kissa-youtube-music/download).
+   Right-click it, choose **Extract All**, pick the same folder you used before, and click **Extract**.
+   When Windows asks, choose **Replace the files in the destination**.
 2. Open `chrome://extensions` (or `edge://extensions`) and press the round **Reload** arrow
    on "Kissa for YouTube Music".
 3. Refresh any open YouTube Music tab, so it picks up the new version.
