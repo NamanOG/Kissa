@@ -12,7 +12,7 @@ Open the room, start your music in the player you already use, and let the album
 
 <a href="https://apps.microsoft.com/detail/9p3n4x4wm80j"><img src="https://get.microsoft.com/images/en-us%20dark.svg" height="52" alt="Get Kissa from Microsoft Store" /></a>
 
-**Free for Windows 10 and 11 · 64-bit · Version 5.3.0**
+**Free for Windows 10 and 11 · 64-bit · Version 5.4.0**
 
 > **Kissa is available only from the Microsoft Store.** GitHub installers stopped at 5.1.0. A copy installed from GitHub keeps working but will not receive new versions, so install Kissa from the [Microsoft Store](https://apps.microsoft.com/detail/9p3n4x4wm80j) to stay up to date.
 
@@ -50,6 +50,14 @@ The Shelf keeps every record you played, with covers, plays and the lines you sa
 
 ![The Shelf showing a grid of albums played in Kissa, from OK Computer to After Hours](./assets/readme/shelf.webp)
 
+## In 5.4, something to come back to
+
+- **Two new Reserve rooms.** The Six, a penthouse over Toronto at 2 am, and Uptown local, a comic-book subway car that glitches on the beat.
+- **A free room every day.** One Reserve room is yours until midnight.
+- **A star atlas** that draws a constellation for every song heard to the end, in Reserve.
+- **Sealed sleeves and a weekly print** for the listening you actually do.
+- **Stay in the tray** and start quietly with Windows, if you turn it on.
+
 ## In 5.3, the room stays up late
 
 **Night mode** dims the room to the whole cover as weather, a small clock and the words that are playing. A **Studio deck** joins the house turntable, and the deck can tilt toward you for a closer look. Your plays can go to **Last.fm** or **ListenBrainz**, **YouTube Music** now plays a full part in a Chromium browser, and **Kissa On Air** puts what you're playing on a stream through a local page for OBS. **Today in Kissa** leaves a small note each day about something worth trying.
@@ -66,7 +74,7 @@ Your own records still move in: add the folders where your music lives, and Kiss
 
 ## Kissa Reserve
 
-An optional add-on for the room you already use, bought once inside Kissa. Sixteen painted rooms stand behind the deck, from a Lisbon morning to a field of cherry blossom, each with its own light, motion and sound.
+An optional add-on for the room you already use, bought once inside Kissa. Eighteen painted rooms stand behind the deck, from a Lisbon morning to a field of cherry blossom, each with its own light, motion and sound.
 
 ![Kissa Reserve: an Italian hill town at golden hour behind the deck, with channel ORANGE on the platter](./assets/readme/reserve-painted-room.webp)
 
@@ -82,7 +90,7 @@ Records can be pressed in colour or as picture discs with your name in the run-o
 
 ![All sixteen Reserve rooms side by side, each with the deck in place](./assets/readme/reserve-sixteen-rooms.webp)
 
-Try all of it free for two hours, counted only while a room is on screen, at a founding price until 25 December. Everything else in Kissa stays free.
+Try all of it free for two hours, counted only while a room is on screen, at a founding price until 31 December. Everything else in Kissa stays free.
 
 ---
 

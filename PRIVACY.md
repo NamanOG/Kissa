@@ -6,6 +6,7 @@ Kissa is a desktop application that runs on your own PC. It has no accounts, no 
 
 - Your settings, your record shelf (listening history), lyric timing adjustments, a cache of lyrics already found, and your Focus Room sessions (intentions, steps, notes and times) are stored locally in your Windows user profile.
 - Chosen lyric matches and imported LRC text are remembered locally for that recording. Imported files are not uploaded. Use **Lyrics options > Use automatic lyrics** to remove a saved choice for the current recording.
+- Star atlas (Reserve) keeps, for each song heard through with synced lyrics, its title, artist, album, the times you heard it and the shape of its constellation. The lyric text itself is not stored. With Reserve, the playing song's synced lyrics are looked up the same way the Lyrics page does (see below); without it, the atlas only uses lyrics Kissa already found. **Star atlas > Clear the atlas** removes it all.
 - Kissa reads what is currently playing from the Windows System Media Transport Controls (title, artist, album, artwork, playback position). That information is used to draw the turntable and is not uploaded anywhere.
 
 ## What Kissa requests from other services
