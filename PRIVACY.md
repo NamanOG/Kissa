@@ -1,6 +1,6 @@
 # Privacy
 
-Kissa is a desktop application that runs on your own PC. It has no accounts, no analytics, no advertising and no telemetry. Nothing about you or your listening is sent to the developer.
+Kissa is a desktop application that runs on your own PC. It has no accounts and no advertising, and what you listen to is never sent to the developer. Microsoft Store installs send anonymous usage counts, such as how often Night is opened, unless you turn them off. You can also choose to send a crash report. Both are described below.
 
 ## What stays on your PC
 
@@ -63,6 +63,30 @@ In India you can also pay for Reserve by UPI on the website's Reserve page, dire
 - **Last.fm and ListenBrainz:** if you connect your own account, Kissa sends each track you play (title, artist, album and the time you played it) to that service so it appears in your listening history there. Last.fm signs you in on its own website; ListenBrainz uses a user token you paste in. Disconnecting stops it. Each service handles your data under its own privacy policy.
 - **Kissa On Air:** a page for OBS that shows your record. It runs only on your own PC (`http://127.0.0.1`, ports 47340-47342), answers only requests from this PC, and is off until you switch it on.
 - **Phone remote:** works only on your own Wi-Fi, after you scan a QR code and enter a six-digit code. Nothing goes through the internet.
+
+## Anonymous usage counts (Store installs, on unless you turn it off)
+
+Kissa installed from the Microsoft Store tells Microsoft's Store analytics when certain things happen, so the developer can see what gets used and what does not. The developer sees only totals, such as how many times Night was opened that day.
+
+**What is counted**, most of it at most once a day:
+
+- that Kissa started, and that it was used that day, that week and that month
+- which features you open, turn on or stay with for ten minutes, the kind of app the music comes from (such as Spotify or a web browser), and which Reserve rooms you choose
+- once a week, which settings you keep on or have turned off (such as Discord sharing, starting with Windows, or Spanish), and which features have ever been used on your PC
+- whether music played for 10 minutes, 30 minutes, an hour or three hours that day
+- roughly how long Kissa has been on your PC: the first day, the second, the first week, the first month, or longer, and whether a new install is used again the next day, in its second week and in its second month
+- whether you own Reserve, are trying it, or neither, and the steps to buying it, such as opening its page, starting the trial or closing the purchase window
+- a few problems, such as lyrics not found, no player detected, or that Kissa crashed or froze last time (only that it happened, not the report below), and whether the first guide was finished
+
+**What is never in a count:** songs, artists, albums, searches, file names, your name, your email, a Reserve key, or an ID for you or your PC. Every count is a fixed word from a list built into Kissa. So that each counts only once, Kissa keeps a note on your PC of when it last counted; the note is never sent.
+
+Microsoft's own software carries the counts and adds technical details, such as the Kissa version, country or region and type of device. Microsoft handles them under its own [privacy statement](https://privacy.microsoft.com/privacystatement).
+
+To stop it, turn off **Settings > About > Share anonymous usage counts**. It stops at once, and counts still waiting on your PC, and that note, are thrown away. Copies of Kissa that did not come through the Store send none.
+
+## Crash reports (only if you press Send)
+
+If Kissa crashes or freezes, it keeps a short log of error codes and up to two crash files on your PC, and uploads none of it by itself. The next time you open Kissa it may ask, once for that crash, whether to send a report. The report holds the Kissa, Windows and Electron versions, your processor type, memory size and graphics card, and the error codes. It has no songs, name, files or crash files, and you can read the exact text before you send it. It goes to the developer by email through the Kissa website and Resend, an email delivery service. The website uses your IP address, scrambled and only in memory for an hour, to stop floods of reports.
 
 ## Links you open yourself
 
