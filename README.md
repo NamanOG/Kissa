@@ -10,11 +10,11 @@ Kissa takes its name from Japan's jazz kissa: listening cafés where you sit wit
 
 Open the room, start your music in the player you already use, and let the album find its color. The sound stays with your player while Kissa follows the active Windows media session.
 
-<a href="https://apps.microsoft.com/detail/9p3n4x4wm80j"><img src="https://get.microsoft.com/images/en-us%20dark.svg" height="52" alt="Get Kissa from Microsoft Store" /></a>
+<a href="https://apps.microsoft.com/detail/9p3n4x4wm80j?cid=github"><img src="https://get.microsoft.com/images/en-us%20dark.svg" height="52" alt="Get Kissa from Microsoft Store" /></a>
 
-**Free for Windows 10 and 11 · 64-bit · Version 5.4.0**
+**Free for Windows 10 and 11 · 64-bit · Version 5.5.0**
 
-> **Kissa is available only from the Microsoft Store.** GitHub installers stopped at 5.1.0. A copy installed from GitHub keeps working but will not receive new versions, so install Kissa from the [Microsoft Store](https://apps.microsoft.com/detail/9p3n4x4wm80j) to stay up to date.
+> **Kissa is available only from the Microsoft Store.** GitHub installers stopped at 5.1.0. A copy installed from GitHub keeps working but will not receive new versions, so install Kissa from the [Microsoft Store](https://apps.microsoft.com/detail/9p3n4x4wm80j?cid=github) to stay up to date.
 
 If the room becomes part of your listening ritual, leave a [rating or review in the Microsoft Store](https://apps.microsoft.com/detail/9p3n4x4wm80j) to help another listener find it.
 
@@ -49,6 +49,14 @@ The Focus Room leaves space for a timed sitting, a few small steps, and the song
 The Shelf keeps every record you played, with covers, plays and the lines you saved, as sleeves, a grid or a crate. For a quieter screen, open the mini player or the full-screen Listening Display; pair the phone remote on the same Wi-Fi when you want playback controls in hand.
 
 ![The Shelf showing a grid of albums played in Kissa, from OK Computer to After Hours](./assets/readme/shelf.webp)
+
+## In 5.5, a stamp for the evening
+
+- **A stamp book** that fills while you listen: an album heard whole, a record at first light, a song played fifty times. There are 56 to find, each its own woodblock print.
+- **Gold lacquer** in Reserve: eight golden stamps, and each one gilds more of the painting on your turntable.
+- **Your year on record**, twelve woodblock cards from Pressed, until mid-January.
+- **A note inside the sleeve** that slips out when you play the album again, months later.
+- **Faster**, with a long list of small problems gone.
 
 ## In 5.4, something to come back to
 
@@ -96,7 +104,7 @@ Try all of it free for two hours, counted only while a room is on screen, at a f
 
 ## Make a little room
 
-1. Install Kissa from the **[Microsoft Store](https://apps.microsoft.com/detail/9p3n4x4wm80j)**.
+1. Install Kissa from the **[Microsoft Store](https://apps.microsoft.com/detail/9p3n4x4wm80j?cid=github)**.
 2. Open Kissa, then play a song in Apple Music, Spotify, Tidal, YouTube Music or a Chromium-based browser.
 3. Come back to the Deck. Browse the Shelf, open Lyrics, or choose a listening environment that suits the hour.
 
@@ -106,13 +114,13 @@ Kissa works with Windows media sessions. Playback details and seeking depend on 
 
 Take a moment to [rate or review Kissa in the Microsoft Store](https://apps.microsoft.com/detail/9p3n4x4wm80j). Your note can help another Windows listener decide if this room is for them.
 
-<a href="https://apps.microsoft.com/detail/9p3n4x4wm80j"><img src="https://get.microsoft.com/images/en-us%20dark.svg" height="52" alt="Get Kissa from Microsoft Store" /></a>
+<a href="https://apps.microsoft.com/detail/9p3n4x4wm80j?cid=github"><img src="https://get.microsoft.com/images/en-us%20dark.svg" height="52" alt="Get Kissa from Microsoft Store" /></a>
 
 ---
 
 ## Notes from the listening room
 
-Kissa has no accounts, analytics or telemetry. Kissa Reserve is bought through the Microsoft Store, which handles the payment; in India it can also be paid by UPI on the [Kissa website](https://kissa.glyphcode.studio/), which sends a key for the app. It looks up lyrics and cover artwork from public services. Updates arrive through the Microsoft Store; older GitHub downloads still check GitHub for a newer release. Optional sharing features and their data use are described in the [privacy policy](PRIVACY.md).
+Kissa has no accounts and no ads. Store installs send anonymous usage counts, never what you listen to, and Settings turns them off. Kissa Reserve is bought through the Microsoft Store, which handles the payment; in India it can also be paid by UPI on the [Kissa website](https://kissa.glyphcode.studio/), which sends a key for the app. It looks up lyrics and cover artwork from public services. Updates arrive through the Microsoft Store; older GitHub downloads still check GitHub for a newer release. Optional sharing features and their data use are described in the [privacy policy](PRIVACY.md).
 
 Kissa is free to use. It is not open source, and its code may not be copied or redistributed. New versions are developed privately, and this repository remains the home for notices, the privacy policy and issue reports. See the [LICENSE](LICENSE).
 
@@ -127,11 +135,11 @@ The Microsoft Store is the only installation path for listeners. These notes are
 
 | Part | Technology |
 | --- | --- |
-| Desktop | Electron 39, React 19, TypeScript |
-| Build | electron-vite, Vite 7, electron-builder |
+| Desktop | Electron 45, React 19, TypeScript |
+| Build | electron-vite, Vite 8, electron-builder |
 | Windows media integration | C# .NET 10 and System Media Transport Controls |
 | Screensaver | Native C# .NET 10 supervisor and Windows `.scr` protocol |
-| State and motion | Zustand 5, Web Animations API, Framer Motion 12 |
+| State and motion | Zustand 5, Web Animations API, Framer Motion 15 |
 | Lyrics | LRCLIB |
 
 ### Build on Windows
