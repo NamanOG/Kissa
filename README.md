@@ -114,6 +114,8 @@ Kissa works with Windows media sessions. Playback details and seeking depend on 
 
 Take a moment to [rate or review Kissa in the Microsoft Store](https://apps.microsoft.com/detail/9p3n4x4wm80j). Your note can help another Windows listener decide if this room is for them.
 
+New rooms and small listening moments are on Instagram at [@kissa.vinyl](https://www.instagram.com/kissa.vinyl).
+
 <a href="https://apps.microsoft.com/detail/9p3n4x4wm80j?cid=github"><img src="https://get.microsoft.com/images/en-us%20dark.svg" height="52" alt="Get Kissa from Microsoft Store" /></a>
 
 ---
