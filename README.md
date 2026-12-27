@@ -12,7 +12,7 @@ Open the room, start your music in the player you already use, and let the album
 
 <a href="https://apps.microsoft.com/detail/9p3n4x4wm80j?cid=github"><img src="https://get.microsoft.com/images/en-us%20dark.svg" height="52" alt="Get Kissa from Microsoft Store" /></a>
 
-**Free for Windows 10 and 11 · 64-bit · Version 5.5.0**
+**Free for Windows 10 and 11 · 64-bit · Version 5.6.0**
 
 > **Kissa is available only from the Microsoft Store.** GitHub installers stopped at 5.1.0. A copy installed from GitHub keeps working but will not receive new versions, so install Kissa from the [Microsoft Store](https://apps.microsoft.com/detail/9p3n4x4wm80j?cid=github) to stay up to date.
 
@@ -24,7 +24,7 @@ If the room becomes part of your listening ritual, leave a [rating or review in 
 
 One evening it's *Ghost Town*. The sleeve sits beside the deck, the label turns on the platter, and Kissa takes the colour of the album into the room while Moving light follows the music. It works with whatever is playing in Spotify, Apple Music, TIDAL or YouTube Music.
 
-![The Deck in Kissa 5.3 playing Ghost Town by Kanye West, the room washed in the blue of the ye cover](./assets/readme/deck-ghost-town.webp)
+![The Deck in Kissa playing Ghost Town by Kanye West, the room washed in the blue of the ye cover](./assets/readme/deck-ghost-town.webp)
 
 *"Ghost Town" by Kanye West, from **ye**. Every record lights the room.*
 
@@ -49,6 +49,12 @@ The Focus Room leaves space for a timed sitting, a few small steps, and the song
 The Shelf keeps every record you played, with covers, plays and the lines you saved, as sleeves, a grid or a crate. For a quieter screen, open the mini player or the full-screen Listening Display; pair the phone remote on the same Wi-Fi when you want playback controls in hand.
 
 ![The Shelf showing a grid of albums played in Kissa, from OK Computer to After Hours](./assets/readme/shelf.webp)
+
+## In 5.6.0, album covers that move
+
+- **Animated covers**, a Reserve exclusive: some albums have a cover that moves. When you play one, a small lit tab waits beside it. Press the tab and the cover comes to life. It stays still until you ask, and one switch in Settings hides it.
+- **Sign your turntable**, in Reserve: draw your signature or type your name, and watch it being cut into your turntable. It stays there, whichever record you play.
+- **For everyone**: covers appear sooner on the deck and the Shelf, sorting the Shelf by colour works for every cover, the side bar and controls fit small windows, Kissa opens at the size you left it, and a good number of smaller bugs are gone.
 
 ## In 5.5, a stamp for the evening
 
@@ -96,9 +102,9 @@ Each room has a small motion of its own. In Sakura fields, deer, petals and wind
 
 Records can be pressed in colour or as picture discs with your name in the run-out, the deck comes in more finishes, Night mode lets the lyrics gather into a constellation for the song, and Pressed prints come on Reserve papers with your own seal.
 
-![All sixteen Reserve rooms side by side, each with the deck in place](./assets/readme/reserve-sixteen-rooms.webp)
+![Sixteen of the eighteen Reserve rooms side by side, each with the deck in place](./assets/readme/reserve-sixteen-rooms.webp)
 
-Try all of it free for two hours, counted only while a room is on screen, at a founding price until 31 December. Everything else in Kissa stays free.
+Try it free for two hours, counted only while a room is on screen; the signature comes with owning it. You pay once, and everything else in Kissa stays free.
 
 ---
 
@@ -124,56 +130,9 @@ New rooms and small listening moments are on Instagram at [@kissa.vinyl](https:/
 
 Kissa has no accounts and no ads. Store installs send anonymous usage counts, never what you listen to, and Settings turns them off. Kissa Reserve is bought through the Microsoft Store, which handles the payment; in India it can also be paid by UPI on the [Kissa website](https://kissa.glyphcode.studio/), which sends a key for the app. It looks up lyrics and cover artwork from public services. Updates arrive through the Microsoft Store; older GitHub downloads still check GitHub for a newer release. Optional sharing features and their data use are described in the [privacy policy](PRIVACY.md).
 
-Kissa is free to use. It is not open source, and its code may not be copied or redistributed. New versions are developed privately, and this repository remains the home for notices, the privacy policy and issue reports. See the [LICENSE](LICENSE).
+Kissa is free to use. It is not open source, and its code may not be copied or redistributed. New versions are developed privately: the source kept here stops at 5.1.0, and this repository remains the home for notices, the privacy policy and issue reports. See the [LICENSE](LICENSE).
 
 © 2026 Naman Bagdiya · [GlyphCode](https://www.glyphcode.studio/)
-
-<details>
-<summary>For people who build Kissa</summary>
-
-The Microsoft Store is the only installation path for listeners. These notes are for people working on the Windows app from source.
-
-### The cabinet
-
-| Part | Technology |
-| --- | --- |
-| Desktop | Electron 45, React 19, TypeScript |
-| Build | electron-vite, Vite 8, electron-builder |
-| Windows media integration | C# .NET 10 and System Media Transport Controls |
-| Screensaver | Native C# .NET 10 supervisor and Windows `.scr` protocol |
-| State and motion | Zustand 5, Web Animations API, Framer Motion 15 |
-| Lyrics | LRCLIB |
-
-### Build on Windows
-
-Requirements: Windows 10 or 11 (64-bit), Node.js 20 or later, npm 10 or later, and the .NET 10 SDK.
-
-```bash
-git clone https://github.com/NamanOG/Kissa.git
-cd Kissa
-npm install
-npm run build:smtc
-npm run build:screensaver
-npm run dev
-```
-
-Run the checks and create Windows builds with:
-
-```bash
-npm run typecheck
-npm run lint
-npm run test
-npm run build:win
-npm run build:store
-```
-
-Release packages are written to `apps/desktop/dist/`. `build:store` creates a Store upload package; it does not publish a submission. Store installations receive updates through Microsoft Store.
-
-### The Windows screensaver
-
-The optional `Kissa.scr` supervisor receives the Windows screensaver arguments and launches `Kissa.exe --screensaver` to show the Listening Display. Registration is opt-in in **Settings → Windows Screensaver**. Kissa changes only its own `SCRNSAVE.EXE` value for the current user. It does not change Windows' idle timeout or global screensaver activation, and unregistering Kissa leaves another selected screensaver alone.
-
-</details>
 
 <details>
 <summary>Earlier chapters</summary>
