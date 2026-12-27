@@ -138,9 +138,9 @@ Kissa is free to use. It is not open source, and its code may not be copied or r
 <summary>Earlier chapters</summary>
 
 - **5.2.0:** Your own records on the Shelf with gapless play, crossfades and ReplayGain; Sessions, Ctrl+K and Kissa Reserve. [What's new](https://kissa.glyphcode.studio/whats-new/)
-- **5.1.0:** A smoother arrival, Moving light settings, a tonearm that tracks the song, Reduce motion and Increase contrast. [Release notes](https://github.com/NamanOG/Kissa/releases/tag/v5.1.0)
-- **5.0.0:** Pressed listening stories, phone remote, local albums, Party mode, Listening Display, mini player and sleep timer. [Release notes](https://github.com/NamanOG/Kissa/releases/tag/v5.0.0)
-- **4.4.0:** Turntable finishes and pressings, Record Crate, refined controls and settings. [Release notes](https://github.com/NamanOG/Kissa/releases/tag/v4.4.0)
+- **5.1.0:** A smoother arrival, Moving light settings, a tonearm that tracks the song, Reduce motion and Increase contrast.
+- **5.0.0:** Pressed listening stories, phone remote, local albums, Party mode, Listening Display, mini player and sleep timer.
+- **4.4.0:** Turntable finishes and pressings, Record Crate, refined controls and settings.
 - **4.3.1:** More reliable media detection, artwork and lyrics handling, plus a lighter Deck.
 - **4.3.0:** Focus sessions, rooms, session review, sharing options, and improvements across the Shelf and lyrics.
 - **4.2.0:** Microsoft Store build, setup preferences, a smaller package, lyrics refinements and accessibility settings.
