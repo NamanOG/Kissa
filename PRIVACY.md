@@ -4,7 +4,7 @@ Kissa is a desktop application that runs on your own PC. It has no accounts and 
 
 ## What stays on your PC
 
-- Your settings, your record shelf (listening history), lyric timing adjustments, a cache of lyrics already found, and your Focus Room sessions (intentions, steps, notes and times) are stored locally in your Windows user profile.
+- Your settings, your record shelf (listening history), lyric timing adjustments, a cache of lyrics already found, animated covers already found (up to 300 MB) with a list of albums that have none, and your Focus Room sessions (intentions, steps, notes and times) are stored locally in your Windows user profile.
 - Chosen lyric matches and imported LRC text are remembered locally for that recording. Imported files are not uploaded. Use **Lyrics options > Use automatic lyrics** to remove a saved choice for the current recording.
 - Star atlas (Reserve) keeps, for each song heard through with synced lyrics, its title, artist, album, the times you heard it and the shape of its constellation. The lyric text itself is not stored. With Reserve, the playing song's synced lyrics are looked up the same way the Lyrics page does (see below); without it, the atlas only uses lyrics Kissa already found. **Star atlas > Clear the atlas** removes it all.
 - Kissa reads what is currently playing from the Windows System Media Transport Controls (title, artist, album, artwork, playback position). That information is used to draw the turntable and is not uploaded anywhere.
@@ -17,6 +17,9 @@ To show lyrics and cover artwork, Kissa looks them up from public services. Thes
 | :--- | :--- | :--- |
 | [LRCLIB](https://lrclib.net) | Synced lyrics and alternate matches | Track title and artist, with album and duration where known; a search you enter and the ID of a match you choose |
 | iTunes Search API (Apple) | Cover artwork and track matching | A search term built from title and artist |
+| Apple Music album pages | Reserve, owned or on trial: whether the album that is playing has an animated cover, so Kissa can offer it. Without Reserve, or with **Animated covers** turned off in Settings, nothing is looked up | A search term built from artist and album or title (through the iTunes Search API above, in the US store and, if the album is not there, in the store of your PC's country), then the album's public page and small copies of its cover, to check it is the right album. No account, sign-in or cookies |
+| Apple's video server | Reserve: the animated cover itself. Covers stay still until you press **Animate cover** beside one, and no video is downloaded before that. After that press, covers on the same screen play by themselves until you press **Stop animation** | A request for the album's video file, and for a smaller copy that plays while it downloads and is not saved. The file is kept on your PC, 300 MB in all at most; **Clear** in Settings, under Performance, removes the saved videos; the list of albums already looked up stays on your PC |
+| kissa.glyphcode.studio | Reserve, owned or on trial: a small file that says whether animated covers are available at the moment, read when Kissa starts and about every three hours. Not read with **Animated covers** turned off in Settings | A plain request for that file, with nothing about you or your music in it |
 | Deezer API | Cover artwork, as a fallback | A search term built from title and artist |
 | GitHub | Older GitHub downloads only: checking for and downloading updates. Microsoft Store installs update through the Store | A request for the latest Kissa release |
 
@@ -45,7 +48,7 @@ The website's support page lists a UPI ID and QR code and a Buy Me a Coffee link
 Kissa Reserve is an optional one-time add-on sold through the Microsoft Store. Microsoft handles the purchase, your payment details and your license under its own privacy policy, and gives the developer its usual sales reports. Kissa asks the Store only for the price and whether you own Reserve, and never sees your payment details.
 
 - **Your photo:** if you choose a photo as a room, Kissa keeps a resized copy in its data folder on your PC. It is never uploaded, and you can remove it in Reserve.
-- **Your name:** a name you enter for your records stays on your PC.
+- **Your name and signature:** a name you enter for your records or your turntable, and a signature you draw or type, are saved only on your PC, and in a backup file if you make one.
 - **The trial:** whether you have used the trial, and when it ends, is stored on your PC.
 
 ### Reserve paid by UPI (India)
@@ -96,7 +99,7 @@ Focus session cards are rendered on your PC and saved or copied only when you ch
 
 ## The website
 
-The Kissa website sets no cookies for visitors. Its private admin page, used only by the developer, sets one sign-in cookie. It counts page visits with Vercel Web Analytics, which is cookieless and records pages viewed, referrer, browser, operating system, device type and country, without identifying individual visitors. It loads its typefaces from Google Fonts (the app itself carries its own fonts and contacts no font server).
+The Kissa website sets no cookies for visitors. Its private admin page, used only by the developer, sets one sign-in cookie. It counts page visits with Vercel Web Analytics, which is cookieless and records pages viewed, referrer, browser, operating system, device type and country, without identifying individual visitors. Its typefaces come from the website itself, and the app carries its own fonts, so no font server is contacted.
 
 ## Changes and contact
 
