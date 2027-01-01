@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/readme/kissa-cover.webp" alt="Kissa cover on warm stitched paper: the record mark, the words 'Some songs ask you to stay' and Kissa 5.3 playing Ghost Town by Kanye West on the Deck" width="100%" />
+  <img src="./assets/readme/kissa-cover.webp" alt="Kissa cover on warm stitched paper: the record mark, the words 'Some songs ask you to stay' and Kissa playing Ghost Town by Kanye West on the Deck" width="100%" />
 </p>
 
 # Kissa
